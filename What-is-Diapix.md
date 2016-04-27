@@ -11,3 +11,8 @@ Categorizing communication breakdowns as occurring due to the four causes:
 The Diapix Method is a dialogue elicitation procedure in which two conversational partners collaboratively find differences between two similar pictures. Subjects were paired with a conversational partner with normal hearing who was naïve to the Diapix Task. 
 
 Transcriptions were coded for communication breakdown occurrence as well as cause of communication breakdown independently by the study’s of two authors.
+
+# Current Use and Problem
+**Current use of Diapix**: Laminated pictures are currently used, where two participants who are unable to see each other see two different versions of the same scene, and are told to find the differences. They are not told how many differences there are, but they were created to have 12. Participants use a whiteboard marker to circle the differences, and their conversation is recorded and transcribed. 
+
+Wouldn’t it be much more easy and efficient if in app is used? Precision, proper information handling and automation – let’s do it!
